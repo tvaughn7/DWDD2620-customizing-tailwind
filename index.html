@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header with responsive grid layout -->
+    <header class="flex items-center justify-between p-4 bg-mygray-900 text-white">
+        <!-- Logo -->
+        <div class="font-orbitron text-xl font-bold text-mycyan-400">
+            RetroPixel
+        </div>
+        
+        <!-- Right side icons -->
+        <div class="flex items-center space-x-4">
+            <!-- Hamburger Icon (visible on small screens, hidden on large screens) -->
+            <button class="md:hidden" onclick="toggleMobileMenu()">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+            
+            <!-- Search Icon -->
+            <button>
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                </svg>
+            </button>
+            
+            <!-- Profile Icon -->
+            <button>
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="bg-mygray-800 text-white shadow-lg">
+        <!-- Desktop Navigation (hidden on mobile) -->
+        <div class="hidden lg:flex justify-center space-x-8 p-4">
+            <a href="#" class="font-orbitron hover:text-mycyan-400 transition-colors duration-200 px-4 py-2 rounded">
+                🕹️ Consoles
+            </a>
+            <a href="#" class="font-orbitron hover:text-mycyan-400 transition-colors duration-200 px-4 py-2 rounded">
+                🎮 Games
+            </a>
+            <a href="#" class="font-orbitron hover:text-mycyan-400 transition-colors duration-200 px-4 py-2 rounded">
+                👾 Accessories
+            </a>
+            <a href="#" class="font-orbitron hover:text-mycyan-400 transition-colors duration-200 px-4 py-2 rounded">
+                🛠️ Repairs
+            </a>
+        </div>
+
+        <!-- Mobile Navigation (visible when hamburger is clicked) -->
+        <div class="lg:hidden hidden" id="mobile-menu">
+            <div class="flex flex-col space-y-2 p-4">
+                <a href="#" class="font-orbitron hover:text-mycyan-400 transition-colors duration-200 px-4 py-3 rounded border-b border-mygray-700">
+                    🕹️ Consoles
+                </a>
+                <a href="#" class="font-orbitron hover:text-mycyan-400 transition-colors duration-200 px-4 py-3 rounded border-b border-mygray-700">
+                    🎮 Games
+                </a>
+                <a href="#" class="font-orbitron hover:text-mycyan-400 transition-colors duration-200 px-4 py-3 rounded border-b border-mygray-700">
+                    👾 Accessories
+                </a>
+                <a href="#" class="font-orbitron hover:text-mycyan-400 transition-colors duration-200 px-4 py-3 rounded">
+                    🛠️ Repairs
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="p-8 bg-mygray-100 min-h-screen max-w-6xl mx-auto">
+        <!-- Page Title -->
+        <h1>Tailwind CSS Customization Documentation</h1>
+        
+        <!-- Section 1: Font Family Overrides -->
+        <section class="mb-12">
+            <h2>Font Family Overrides</h2>
+            <p>Three steps to implement custom fonts in Tailwind:</p>
+            
+            <div class="space-y-6">
+                <!-- Step 1: @theme declaration -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-orbitron text-lg font-semibold text-mygray-800 mb-3">1. @theme Declaration in input.css</h3>
+                    <p>Added font variable to @theme block:</p>
+                    <img src="./images/font (3).png" alt="@theme declaration in input.css" class="w-full rounded border mt-3">
+                </div>
+                
+                <!-- Step 2: Google Fonts import -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-orbitron text-lg font-semibold text-mygray-800 mb-3">2. Google Fonts Import in HTML Head</h3>
+                    <p>Imported Orbitron font from Google Fonts:</p>
+                    <img src="./images/font (2).png" alt="Google Fonts import in HTML head" class="w-full rounded border mt-3">
+                </div>
+                
+                <!-- Step 3: Tailwind class usage -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-orbitron text-lg font-semibold text-mygray-800 mb-3">3. Using as Tailwind Class</h3>
+                    <p>Applied the custom font using Tailwind class:</p>
+                    <img src="./images/font (1).png" alt="Using font-orbitron as Tailwind class" class="w-full rounded border mt-3">
+                    <p class="font-orbitron mt-3 text-mycyan-400">This text demonstrates the Orbitron font in use!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Color Overrides -->
+        <section class="mb-12">
+            <h2>Custom Color Palette</h2>
+            <p>Three steps to implement custom colors in Tailwind:</p>
+            
+            <div class="space-y-6">
+                <!-- Step 1: Color palette establishment -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-orbitron text-lg font-semibold text-mygray-800 mb-3">1. Establishing Color Palette</h3>
+                    <p>Created custom color scheme for the page:</p>
+                    <img src="./images/color3.png" alt="Color palette establishment" class="w-full rounded border mt-3">
+                </div>
+                
+                <!-- Step 2: Theme coding in input.css -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-orbitron text-lg font-semibold text-mygray-800 mb-3">2. @theme Implementation in input.css</h3>
+                    <p>Added custom colors to @theme block:</p>
+                    <img src="./images/color2.png" alt="Color theme coding in input.css" class="w-full rounded border mt-3">
+                </div>
+                
+                <!-- Step 3: HTML implementation -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-orbitron text-lg font-semibold text-mygray-800 mb-3">3. Implementing Colors in HTML</h3>
+                    <p>Applied custom colors using Tailwind classes:</p>
+                    <img src="./images/color.png" alt="Color implementation in HTML" class="w-full rounded border mt-3">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Breakpoint Overrides -->
+        <section class="mb-12">
+            <h2>Custom Breakpoint Configuration</h2>
+            <p>Establishing custom responsive breakpoints in Tailwind:</p>
+            
+            <div class="space-y-6">
+                <!-- Breakpoint implementation -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-orbitron text-lg font-semibold text-mygray-800 mb-3">Breakpoint @theme Implementation</h3>
+                    <p>Configured custom breakpoints within the @theme block in input.css:</p>
+                    <img src="./images/breakpoint.png" alt="Breakpoint configuration in input.css theme" class="w-full rounded border mt-3">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-mygray-900 text-white p-6 text-center">
+        <p class="font-orbitron">&copy; 2025 Taylor Vaughn</p>
+    </footer>
+
+    <script src="./scripts.js"></script>
+</body>
+</html>

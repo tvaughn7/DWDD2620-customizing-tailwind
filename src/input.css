@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+    --font-orbitron: "Orbitron", sans-serif;
+
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1280px;
+
+    --color-*: initial;
+
+    /* custom color palette */
+    --color-mygray-100: #f3f4f6;
+    --color-mygray-600: #4b5563;
+    --color-mygray-700: #374151;
+    --color-mygray-800: #1f2937;
+    --color-mygray-900: #111827;
+    
+    --color-mycyan-400: #22d3ee;
+}
+
+main h1 {
+    @apply font-orbitron text-3xl font-bold text-mygray-800 mb-6;
+}
+
+main h2 {
+    @apply font-orbitron text-2xl font-bold text-mygray-700 mb-4;
+}
+
+main p {
+    @apply text-mygray-600 mb-4 leading-relaxed;
+}
+
+main ul {
+    @apply list-disc list-inside mb-4 text-mygray-600;
+}
+
+main li {
+    @apply mb-2;
+}
+
+main a {
+    @apply text-mycyan-400 hover:text-mygray-800 transition-colors duration-200 underline;
+}
+
+nav a {
+    @apply text-white hover:text-mycyan-400 transition-colors duration-200;
+}
